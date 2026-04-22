@@ -1,0 +1,16 @@
+.appLayout {
+  display: flex;
+}
+
+.appMain {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  min-height: calc(100vh - var(--navbar-height));
+  transition: margin-left var(--transition-base);
+}
+
+@media (max-width: 768px) {
+  .appMain {
+    margin-left: 0;
+  }
+}

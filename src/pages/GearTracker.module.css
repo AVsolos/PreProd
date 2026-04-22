@@ -1,0 +1,257 @@
+/* Quick Stats */
+.quickStats {
+  display: flex;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.qs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  background: var(--color-surface);
+  border: 1px solid var(--color-surface-border);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+}
+
+.qs[data-color="success"] { border-color: var(--color-success-muted); }
+.qs[data-color="warning"] { border-color: var(--color-warning-muted); }
+.qs[data-color="danger"] { border-color: var(--color-danger-muted); }
+
+.qsValue {
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+}
+
+.qsLabel {
+  color: var(--color-text-muted);
+}
+
+/* Filter Bar */
+.filterBar {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.searchWrapper {
+  flex: 1;
+  min-width: 200px;
+}
+
+.filterGroup {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.viewToggle {
+  display: flex;
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-surface-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.viewBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2) var(--space-3);
+  color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+}
+
+.viewBtn:hover {
+  color: var(--color-text-primary);
+}
+
+.viewActive {
+  background: var(--color-primary-muted);
+  color: var(--color-primary);
+}
+
+/* Gear Grid */
+.gearGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-4);
+}
+
+.gearList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.gearList .gearCard {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto auto auto;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.gearCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.gearHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gearCategory {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+}
+
+.gearCategory[data-cat="camera"] {
+  background: var(--color-primary-muted);
+  color: var(--color-primary);
+}
+.gearCategory[data-cat="lighting"] {
+  background: var(--color-accent-muted);
+  color: var(--color-accent);
+}
+.gearCategory[data-cat="audio"] {
+  background: var(--color-info-muted);
+  color: var(--color-info);
+}
+.gearCategory[data-cat="grip"] {
+  background: var(--color-success-muted);
+  color: var(--color-success);
+}
+
+.gearName {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.gearCategoryLabel {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  margin-top: calc(-1 * var(--space-2));
+}
+
+/* Battery */
+.batterySection {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.batteryBar {
+  flex: 1;
+  height: 6px;
+  background: var(--color-bg-tertiary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.batteryFill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width var(--transition-base);
+}
+
+.batteryPercent {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-muted);
+  min-width: 36px;
+  text-align: right;
+}
+
+/* Checked Out */
+.checkedOutBy {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-xs);
+  color: var(--color-warning);
+  background: var(--color-warning-muted);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  width: fit-content;
+}
+
+.gearNotes {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+/* Actions */
+.gearActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: auto;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-surface-border);
+}
+
+.iconBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+  margin-left: auto;
+}
+
+.iconBtn:hover {
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-primary);
+}
+
+.iconDanger:hover {
+  color: var(--color-danger);
+  background: var(--color-danger-muted);
+}
+
+/* Form */
+.gearForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filterBar {
+    flex-direction: column;
+  }
+
+  .gearGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .gearList .gearCard {
+    grid-template-columns: 1fr;
+  }
+}
