@@ -106,48 +106,6 @@ src/
 
 ---
 
-## 🚀 Setup Instructions
-
-### Prerequisites
-- Node.js 18+
-- A Firebase project
-
-### 1. Clone the repository
-```bash
-git clone https://github.com/yourusername/preprod.git
-cd preprod
-```
-
-### 2. Install dependencies
-```bash
-npm install
-```
-
-### 3. Configure Firebase
-1. Go to [Firebase Console](https://console.firebase.google.com)
-2. Create a new project
-3. Enable **Authentication** → Email/Password and Google
-4. Create a **Cloud Firestore** database
-5. Copy your config values
-
-Create a `.env` file in the root:
-```env
-VITE_FIREBASE_API_KEY=your_api_key
-VITE_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
-VITE_FIREBASE_PROJECT_ID=your_project_id
-VITE_FIREBASE_STORAGE_BUCKET=your_project.appspot.com
-VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
-VITE_FIREBASE_APP_ID=your_app_id
-```
-
-### 4. Run the development server
-```bash
-npm run dev
-```
-
-### 5. Open in browser
-Visit `http://localhost:5173`
-
 ---
 
 ## 📄 License
